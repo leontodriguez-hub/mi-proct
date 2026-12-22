@@ -1,12 +1,179 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>primera web</title>
+    <title>Clash Royale - Landing Page</title>
+    <style>
+        /* Estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b162c;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Barra de navegación */
+        header {
+            background-color: #162a52;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #f5b800;
+        }
+
+        header h1 {
+            color: #f5b800;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #f5b800;
+        }
+
+        /* Sección principal (Hero) */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #1a3a7a, #0b162c);
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            color: #f5b800;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            color: #dce4f7;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #f5b800;
+            color: #0b162c;
+            padding: 14px 32px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #ffd038;
+            transform: scale(1.05);
+        }
+
+        /* Sección de características */
+        .features {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .features h3 {
+            font-size: 30px;
+            margin-bottom: 40px;
+            color: #f5b800;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #162a52;
+            padding: 25px;
+            border-radius: 10px;
+            width: 280px;
+            border-top: 4px solid #3c82f6;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .card h4 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #f5b800;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #dce4f7;
+        }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #070e1c;
+            color: #8fa3cc;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
 </head>
 <body>
-    <h1>bienvenido a mi pagina</h1>
-    <p>estuvo muy dificil jajaja</p>
+
+    <header>
+        <h1>CLASH ROYALE</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#caracteristicas">Características</a>
+            <a href="#descarga">Descargar</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h2>¡Entra a la Arena!</h2>
+        <p>Colecciona y mejora docenas de cartas con las tropas, hechizos y defensas de Clash of Clans que ya conoces y adoras. ¡Derrota al rey enemigo y gana trofeos!</p>
+        <a href="https://clashroyale.com/" target="_blank" class="btn" id="descarga">Jugar Gratis</a>
+    </section>
+
+    <section class="features" id="caracteristicas">
+        <h3>¿Qué te espera en la Arena?</h3>
+        <div class="cards">
+            <div class="card">
+                <h4>Batallas 1c1 y 2c2</h4>
+                <p>Desafía a jugadores de todo el mundo en tiempo real y demuestra tu mejor estrategia.</p>
+            </div>
+            <div class="card">
+                <h4>Más de 100 Cartas</h4>
+                <p>Desbloquea hechizos, tropas y estructuras para crear el mazo definitivo.</p>
+            </div>
+            <div class="card">
+                <h4>Clanes y Guerras</h4>
+                <p>Únete a un clan para compartir cartas, conversar y competir en la Guerra de Clanes.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Página creada como tarea práctica de HTML y CSS. Clash Royale es marca de Supercell.</p>
+    </footer>
+
 </body>
 </html>
