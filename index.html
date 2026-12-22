@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clash Royale - Landing Page Completa</title>
+    <title>Clash Royale - Landing Page y Campeones CRL</title>
     <style>
         /* Estilos generales */
         * {
@@ -30,6 +30,8 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
             border-bottom: 3px solid #f5b800;
             position: sticky;
             top: 0;
@@ -45,7 +47,7 @@
         nav a {
             color: #ffffff;
             text-decoration: none;
-            margin-left: 20px;
+            margin-left: 18px;
             font-weight: bold;
             transition: color 0.3s;
             font-size: 15px;
@@ -166,7 +168,7 @@
             color: #dce4f7;
         }
 
-        /* Etiquetas de rareza para las cartas destacadas */
+        /* Etiquetas de rareza */
         .badge {
             display: inline-block;
             padding: 4px 10px;
@@ -179,6 +181,56 @@
         .badge-comun { background-color: #3c82f6; color: #fff; }
         .badge-epica { background-color: #9b59b6; color: #fff; }
         .badge-legendaria { background-color: #00d2d3; color: #0b162c; }
+
+        /* Tabla de Campeones y Premios CRL */
+        .table-wrapper {
+            overflow-x: auto;
+            background-color: #162a52;
+            border-radius: 12px;
+            border: 1px solid #2b4a85;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+        }
+
+        table.esports-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            min-width: 720px;
+        }
+
+        .esports-table th,
+        .esports-table td {
+            padding: 14px 18px;
+            border-bottom: 1px solid #244075;
+        }
+
+        .esports-table th {
+            background-color: #102040;
+            color: #f5b800;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .esports-table tr:hover {
+            background-color: #1d3669;
+        }
+
+        .prize {
+            color: #2ecc71;
+            font-weight: bold;
+        }
+
+        .note-box {
+            margin-top: 16px;
+            background-color: #102040;
+            border-left: 4px solid #f5b800;
+            padding: 12px 16px;
+            border-radius: 6px;
+            text-align: left;
+            color: #c7d6f2;
+            font-size: 14px;
+        }
 
         /* Preguntas Frecuentes (FAQ) */
         .faq-container {
@@ -274,6 +326,7 @@
             <a href="#inicio">Inicio</a>
             <a href="#caracteristicas">Modos</a>
             <a href="#cartas">Cartas</a>
+            <a href="#campeones">Campeones</a>
             <a href="#faq">FAQ</a>
             <a href="#comunidad">Únete</a>
         </nav>
@@ -339,6 +392,109 @@
         </div>
     </section>
 
+    <section class="content-section" id="campeones">
+        <h3>Campeones y Premios de Mundiales (CRL)</h3>
+        <div class="table-wrapper">
+            <table class="esports-table">
+                <thead>
+                    <tr>
+                        <th>Año</th>
+                        <th>Torneo</th>
+                        <th>Campeón</th>
+                        <th>Subcampeón</th>
+                        <th>Sede</th>
+                        <th>Bolsa Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2026</td>
+                        <td>CRL World Finals</td>
+                        <td>Mohamed Light</td>
+                        <td>Pedro</td>
+                        <td>Shanghái, China</td>
+                        <td class="prize">$560,000 USD</td>
+                    </tr>
+                    <tr>
+                        <td>2025</td>
+                        <td>CRL World Finals</td>
+                        <td>Mohamed Light</td>
+                        <td>Sub</td>
+                        <td>Atlanta, EE. UU.</td>
+                        <td class="prize">$500,000 USD</td>
+                    </tr>
+                    <tr>
+                        <td>2024</td>
+                        <td>CRL World Finals</td>
+                        <td>Mohamed Light</td>
+                        <td>Ryley</td>
+                        <td>Helsinki, Finlandia</td>
+                        <td class="prize">$500,000 USD</td>
+                    </tr>
+                    <tr>
+                        <td>2023</td>
+                        <td>CRL World Finals</td>
+                        <td>Mugi</td>
+                        <td>Pedro</td>
+                        <td>Helsinki, Finlandia</td>
+                        <td class="prize">$900,000 USD</td>
+                    </tr>
+                    <tr>
+                        <td>2022</td>
+                        <td>CRL World Finals</td>
+                        <td>Mohamed Light</td>
+                        <td>Morten</td>
+                        <td>Helsinki, Finlandia</td>
+                        <td class="prize">$900,000 USD</td>
+                    </tr>
+                    <tr>
+                        <td>2021</td>
+                        <td>CRL World Finals</td>
+                        <td>Mugi</td>
+                        <td>Mohamed Light</td>
+                        <td>Online</td>
+                        <td class="prize">$1,020,000 USD</td>
+                    </tr>
+                    <tr>
+                        <td>2020</td>
+                        <td>CRL World Finals</td>
+                        <td>Team Queso</td>
+                        <td>SK Gaming</td>
+                        <td>Shanghái, China</td>
+                        <td class="prize">$380,000 USD</td>
+                    </tr>
+                    <tr>
+                        <td>2019</td>
+                        <td>CRL World Finals</td>
+                        <td>Team Liquid</td>
+                        <td>W.EDGM</td>
+                        <td>Los Ángeles, EE. UU.</td>
+                        <td class="prize">$400,000 USD</td>
+                    </tr>
+                    <tr>
+                        <td>2018</td>
+                        <td>CRL World Finals</td>
+                        <td>Nova Esports</td>
+                        <td>Vivo Keyd</td>
+                        <td>Chiba, Japón</td>
+                        <td class="prize">$390,000 USD</td>
+                    </tr>
+                    <tr>
+                        <td>2017</td>
+                        <td>Crown Championship</td>
+                        <td>Sergioramos:)</td>
+                        <td>MusicMaster</td>
+                        <td>Londres, Reino Unido</td>
+                        <td class="prize">$400,000 USD</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="note-box">
+            <strong>Dato para tu tarea:</strong> En el historial oficial de finales mundiales no figura <em>Beniju</em> como campeón mundial (es un creador/jugador muy conocido de la comunidad hispana), mientras que <strong>Mohamed Light</strong> lidera la era moderna con múltiples títulos (incluyendo $200,000 USD de primer lugar en las finales de 2025 y 2026).
+        </div>
+    </section>
+
     <section class="content-section" id="faq">
         <h3>Preguntas Frecuentes</h3>
         <div class="faq-container">
@@ -381,7 +537,7 @@
                 const respuesta = boton.nextElementSibling;
                 const signo = boton.querySelector('span');
                 const estaAbierta = respuesta.style.display === 'block';
-                
+
                 respuesta.style.display = estaAbierta ? 'none' : 'block';
                 signo.textContent = estaAbierta ? '+' : '−';
             });
